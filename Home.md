@@ -1,3 +1,3 @@
 Welcome to the jsd2024 wiki!
 
-- Git[/git]
+- [Git](https://github.com/okdevtv/jsd2024/wiki/git)
