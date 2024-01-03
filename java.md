@@ -1,3 +1,13 @@
 # SDKman
 - java version manager
 - https://sdkman.io
+- open bash shell
+- `curl -s "https://get.sdkman.io" | bash`
+- restart bash shell
+- Windows need [Git Bash](https://git-scm.com/)
+- zip in Windows/System32 folder
+  - http://stahlworks.com/dev/index.php?tool=zipunzip
+- `sdk list java`
+- q | quit
+- `sdk install java 17.0.9-amzn`
+- `java -version`
