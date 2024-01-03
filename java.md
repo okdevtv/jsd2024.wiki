@@ -63,29 +63,31 @@
 * 들여쓰기(indent)
 * 예약어(reserved word)
 
+## Build tools
+* [maven](https://okdevtv.com/mib/java/maven)
+* [gradle](https://okdevtv.com/mib/java/gradle)
+* [ant](https://okdevtv.com/mib/java/ant)
+
 ## Other topic
-* [inheritance](/mib/java/inheritance)
-* [interface](/mib/java/interface)
-* [generic](/mib/java/generic)
-* [autoboxing](/mib/java/autoboxing)
-* [annotation](/mib/java/annotation)
-* [lambda](/mib/java/lambda)
-* [future](/mib/java/future)
-* [jdbc](/mib/java/jdbc)
-* [junit](/mib/java/junit)
-* [tomcat](/mib/java/tomcat)
-* [war](/mib/java/war)
-* [deploy](/mib/java/deploy)
-* [maven](/mib/java/maven)
-* [gradle](/mib/java/gradle)
-* [ant](/mib/java/ant)
-* [lombok](/mib/java/lombok)
-* [httpclient](/mib/java/httpclient)
-* [excel](/mib/java/excel)
+* [inheritance](https://okdevtv.com/mib/java/inheritance)
+* [interface](https://okdevtv.com/mib/java/interface)
+* [generic](https://okdevtv.com/mib/java/generic)
+* [autoboxing](https://okdevtv.com/mib/java/autoboxing)
+* [annotation](https://okdevtv.com/mib/java/annotation)
+* [lambda](https://okdevtv.com/mib/java/lambda)
+* [future](https://okdevtv.com/mib/java/future)
+* [jdbc](https://okdevtv.com/mib/java/jdbc)
+* [junit](https://okdevtv.com/mib/java/junit)
+* [tomcat](https://okdevtv.com/mib/java/tomcat)
+* [war](https://okdevtv.com/mib/java/war)
+* [deploy](https://okdevtv.com/mib/java/deploy)
+* [lombok](https://okdevtv.com/mib/java/lombok)
+* [httpclient](https://okdevtv.com/mib/java/httpclient)
+* [excel](https://okdevtv.com/mib/java/excel)
 
 ## related
-- [servlet](/mib/java/servlet)
-- [jsp](/mib/java/jsp)
+- [servlet](https://okdevtv.com/mib/java/servlet)
+- [jsp](https://okdevtv.com/mib/java/jsp)
 
 ## 실행 경로
 ```java
