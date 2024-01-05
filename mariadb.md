@@ -6,7 +6,7 @@
   * mac : `brew install mariadb` or `brew install mariadb@10.5`
   * Amazon Linux 2023
 ```
-sudo dnf install mariadb105-server
+sudo dnf install mariadb105-server -y
 sudo systemctl start mariadb
 sudo mariadb-secure-installation
 ```
