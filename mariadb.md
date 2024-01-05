@@ -8,11 +8,6 @@
 ```
 sudo dnf install mariadb105-server
 sudo systemctl start mariadb
-```
-
-```
-sudo yum install MariaDB-server
-sudo systemctl start mariadb
 sudo mariadb-secure-installation
 ```
 
@@ -22,13 +17,14 @@ sudo mariadb-secure-installation
 
 ```sql
 create database devdb;
-GRANT ALL PRIVILEGES ON devdb.* TO devuser@localhost IDENTIFIED BY 'devpass' WITH GRANT OPTION;
+GRANT ALL PRIVILEGES ON devdb.* TO devuser@localhost IDENTIFIED BY 'devpass';
+# GRANT ALL PRIVILEGES ON devdb.* TO devuser@'%' IDENTIFIED BY 'devpass';
 ```
 
 * MySQL 8+
 
 ```sql
-create user 'devuser'@'localhost' identified by 'devpass';
+create user 'devuser'@'localhost' identified by 'Devpass12#';
 grant all on devdb.* to 'devuser'@'localhost';
 ```
 
@@ -46,9 +42,9 @@ GRANT TRIGGER, SELECT, SHOW VIEW ON devdb.* TO devuser@localhost IDENTIFIED BY '
 
 ## DB backup
 ```
-mysqldump -h localhost -u devuser -p devpass devdb > okdevdb-20180724.sql
+mysqldump -h localhost -u devuser -p devpass devdb > okdevdb-20240105.sql
 # low CPU
-mysqldump -h localhost -u devuser -p devpass --single-transaction --quick --lock-tables=false $DBNAME > okdevdb-20180724.sql
+mysqldump -h localhost -u devuser -p devpass --single-transaction --quick --lock-tables=false $DBNAME > okdevdb-20240105.sql
 ```
 
 ## Timezone
