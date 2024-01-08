@@ -165,6 +165,6 @@ public class ExampleBean implements DisposableBean {
   * http://bit.ly/okdevtv-spring
 * Spring Guides
   * http://spring.io/guides
-  * [가이드 목록](https://okky.kr/article/619099)
+  * [가이드 목록](https://okky.kr/article/1483759)
 * 스프링 프레임워크 레퍼런스 번역
   * http://blog.outsider.ne.kr/tag/스프링%20프레임워크
