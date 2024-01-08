@@ -1,6 +1,7 @@
 # Spring Framework
 * http://spring.io
 * 2002 Rod Johnson
+* 자료: https://bit.ly/okspringboot
 
 ## 시작하기
 
